@@ -1,27 +1,21 @@
+<img src="https://airwavy.xyz/og-image.png" alt="Airwavy" width="720">
+
 # Airwavy
 
-**The Best Discord Bot for Moderation, Music & Server Automation**
+One Discord bot for safety, welcomes, music, tickets, levels and games. You set it up in Discord or on the web. It's free to use, and Premium adds more room for servers that need it.
 
-Airwavy is a powerful, all-in-one Discord bot designed to make server management easy, engaging, and fun.
-From **advanced moderation** and **high-quality music** to **economy systems**, **giveaways**, and **AI-powered interactions**, Airwavy has everything your community needs in one package.
+**[Add Airwavy](https://go.airwavy.xyz/invite)** · [Open the dashboard](https://dashboard.airwavy.xyz) · [Get help on Discord](https://go.airwavy.xyz/discord)
 
----
+## What it does
 
-## 📌 Why Airwavy?
+- **Keeps your server safe:** scam messages, raids, warnings and timed bans
+- **Welcomes people:** a message, a picture card, roles and verification
+- **Plays music:** in voice, with a player on the web
+- **Answers members:** tickets, suggestions and automatic replies
+- **Keeps it fun:** levels, coins, games, giveaways and birthdays
 
-* **All-in-One** — Replace multiple bots with one powerful solution
-* **Reliable** — Lag-free performance with regular updates
-* **Engaging** — Keep members active with games, ranking, and events
-* **Supportive** — 24/7 support and active development team
+Everything is on the [features page](https://airwavy.xyz/en/features), and every command is in the [command list](https://airwavy.xyz/en/docs/commands).
 
----
+## More
 
-## 🔗 Links
-
-* [🌊 Invite Airwavy](https://airwavy.xyz)
-* [💬 Join Support Server](https://airwavy.xyz)
-* [📃 View Commands](https://airwavy.xyz/commands)
-
----
-
-> **Airwavy** — One bot. Every feature your Discord server needs.
+[Help pages](https://airwavy.xyz/en/docs) · [Guides](https://airwavy.xyz/en/guides) · [Prices](https://airwavy.xyz/en/pricing) · [Is it online?](https://airwavy.xyz/en/status)
